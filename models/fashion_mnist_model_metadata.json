@@ -1,0 +1,21 @@
+{
+  "classes": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "num_classes": 10,
+  "timestamp": "2026-02-26T21:43:15.830966",
+  "history_summary": {
+    "final_train_acc": 92.22962962962963,
+    "final_val_acc": 91.9,
+    "best_val_acc": 92.11666666666666
+  }
+}
